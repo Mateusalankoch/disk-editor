@@ -14,13 +14,13 @@ Free Pascal 3.2.2** (LCL, Win64). Não usa componentes de terceiros.
 ## Requisitos
 
 - **Windows 10 ou 11, 64 bits.** O programa usa a API de discos do Windows e não roda em Linux nem macOS.
-- **Para só executar:** nada a instalar. Use o `.zip` da Release.
+- **Para só executar:** nada a instalar. Use o `.zip` da [Release](https://github.com/Mateusalankoch/disk-editor/releases/tag/v1.0).
 - **Para compilar:** Lazarus 4.8 com Free Pascal 3.2.2 (Win64). Não há pacotes nem componentes extras.
 - **Administrador:** só para abrir discos físicos e volumes reais. Discos de demonstração, arquivos-imagem e arquivos comuns abrem como usuário comum.
 
 ## Executar sem compilar
 
-1. Na página do repositório no GitHub, abra **Releases** e baixe `DiskEditor-win64.zip`.
+1. Baixe o [`DiskEditor-win64.zip`](https://github.com/Mateusalankoch/disk-editor/releases/download/v1.0/DiskEditor-win64.zip) (ou abra a [página da Release v1.0](https://github.com/Mateusalankoch/disk-editor/releases/tag/v1.0)).
 2. Extraia o `.zip` numa pasta. Mantenha a pasta `languages` junto do `.exe`.
 3. Rode `DiskEditor.exe`. Se o Windows SmartScreen avisar que o programa é desconhecido (ele não é assinado digitalmente), clique em **Mais informações > Executar assim mesmo**.
 4. Para testar sem tocar em nenhum disco real, abra `DEMO-MBR`, `DEMO-GPT` ou `DEMO-VOL` na tela inicial. Esses discos existem só na memória.
