@@ -1,0 +1,22 @@
+# Saída de compilação do Lazarus / Free Pascal
+lib/
+bin/
+backup/
+*.o
+*.ppu
+*.a
+*.compiled
+*.lps
+*.bak
+
+# Executáveis gerados (o programa pronto vai na Release do GitHub)
+*.exe
+dist/
+
+# Saída da versão Delphi (delphi-vcl)
+*.dcu
+__history/
+__recovery/
+
+# Backups de setores gerados pelo programa
+*.dbk
